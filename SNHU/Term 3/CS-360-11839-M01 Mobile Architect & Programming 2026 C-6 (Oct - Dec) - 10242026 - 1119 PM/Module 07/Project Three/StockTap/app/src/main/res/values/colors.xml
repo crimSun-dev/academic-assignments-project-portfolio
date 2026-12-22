@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#1F5FBF</color>
+    <color name="brand_dark">#12397A</color>
+    <color name="brand_light">#D9E5FA</color>
+    <color name="on_brand">#FFFFFF</color>
+    <color name="card">#FFFFFF</color>
+    <color name="surface_bg">#F4F6FA</color>
+    <color name="ink">#1B1F27</color>
+    <color name="ink_soft">#4A5160</color>
+    <color name="ok">#1E7A46</color>
+    <color name="warn">#A85F00</color>
+    <color name="out">#B3261E</color>
+    <color name="outline">#C9CFDA</color>
+</resources>

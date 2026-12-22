@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StockTap</string>
+    <string name="tagline">Count it. Tap it. Done.</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="log_in">Log In</string>
+    <string name="create_account">Create Account</string>
+    <string name="login_hint_new">First time here? Tap Create Account.</string>
+    <string name="err_username_required">Enter a username</string>
+    <string name="err_password_required">Enter a password</string>
+    <string name="checking">Checking…</string>
+    <string name="err_username_length">Use 3 to 30 characters</string>
+    <string name="err_password_short">Use at least 8 characters</string>
+    <string name="err_user_not_found">No account with this username. To make one, tap Create Account.</string>
+    <string name="err_username_taken">This username is taken. Pick another one.</string>
+    <string name="err_wrong_password">Wrong password. Try again.</string>
+
+    <!-- Create account screen -->
+    <string name="sign_up_title">Create account</string>
+    <string name="sign_up_intro">Everyone who counts stock on this phone gets their own login.</string>
+    <string name="back_to_login">Back to log in</string>
+    <string name="username_rule">3 to 30 characters. Capital letters do not matter.</string>
+    <string name="password_rule">At least 8 characters</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="err_password_mismatch">The passwords do not match</string>
+    <string name="creating_account">Creating account…</string>
+
+    <string name="inventory_title">Inventory</string>
+    <string name="col_item">ITEM</string>
+    <string name="col_qty">QTY</string>
+    <plurals name="summary_items">
+        <item quantity="one">%d item</item>
+        <item quantity="other">%d items</item>
+    </plurals>
+    <string name="summary_fmt">%1$s  |  Low: %2$d  |  Out: %3$d</string>
+    <string name="add_item">Add item</string>
+    <string name="empty_title">No items yet</string>
+    <string name="empty_body">Tap Add item to enter your first one.</string>
+    <string name="menu_alerts">Alert settings</string>
+    <string name="menu_logout">Log out</string>
+    <string name="status_ok">IN STOCK</string>
+    <string name="status_low">LOW</string>
+    <string name="status_out">OUT</string>
+    <string name="sku_fmt">SKU %1$s</string>
+    <string name="inc_desc">Increase %1$s, current %2$d</string>
+    <string name="dec_desc">Decrease %1$s, current %2$d</string>
+    <string name="delete_generic">Delete item</string>
+    <string name="inc_generic">Increase quantity</string>
+    <string name="dec_generic">Decrease quantity</string>
+    <string name="delete_desc">Delete %1$s</string>
+    <string name="item_deleted">%1$s deleted</string>
+    <string name="undo">Undo</string>
+    <string name="undo_failed">Could not restore %1$s: another item now uses its SKU</string>
+
+    <string name="item_name">Item name</string>
+    <string name="item_sku">SKU</string>
+    <string name="item_qty">Quantity</string>
+    <string name="item_low">Low-stock level</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <string name="nav_up">Back to inventory</string>
+    <string name="alert_settings_title">Alert settings</string>
+    <string name="alert_switch">Text me when an item runs out</string>
+    <string name="alert_why">StockTap texts you only about the stock changes you choose here. It asks for SMS permission only when you turn one of these on. Your carrier\'s message rates apply.</string>
+    <string name="phone_number">Phone number</string>
+    <string name="err_phone">Enter the phone number to text</string>
+    <string name="perm_status_label">Permission status</string>
+    <string name="perm_granted">Allowed: StockTap can send the texts you turn on above.</string>
+    <string name="perm_denied">Not allowed: texts are off. Everything else still works, and the grid still marks items LOW and OUT.</string>
+    <string name="perm_unknown">Not asked yet. Turn on an alert above to choose.</string>
+    <string name="send_test">Send test text</string>
+    <string name="open_phone_settings">Change in phone settings</string>
+    <string name="test_sending">Sending test text</string>
+    <string name="test_failed">Could not send text on this device</string>
+    <string name="test_message">StockTap test: alerts are working.</string>
+    <string name="alert_out_msg">StockTap: %1$s is out of stock.</string>
+    <string name="alert_sending">Sending a text alert about %1$s</string>
+    <string name="alert_failed">This device could not send a text about %1$s</string>
+    <string name="alert_no_phone">No text sent: add a phone number in Alert settings</string>
+
+    <!-- Add / Edit Item screen -->
+    <string name="edit_title_add">Add item</string>
+    <string name="edit_title_edit">Edit item</string>
+    <string name="section_item">WHAT IT IS</string>
+    <string name="section_stock">STOCK</string>
+    <string name="section_where">WHERE IT IS</string>
+    <string name="required">Required</string>
+    <string name="low_helper">Blank = no warning</string>
+    <string name="item_location">Location</string>
+    <string name="location_example">e.g. Aisle 4, Bin C</string>
+    <string name="delete_item">Delete item</string>
+    <string name="delete">Delete</string>
+    <string name="delete_confirm_title">Delete %1$s?</string>
+    <string name="delete_confirm_body">This removes the item from the inventory. You can undo right after.</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_body">Your edits to this item have not been saved.</string>
+    <string name="discard">Discard</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="err_sku_taken">Another item already uses this SKU</string>
+    <string name="item_added">%1$s added</string>
+    <string name="last_changed">Last changed by %1$s, %2$s</string>
+
+    <!-- Grid toolbar -->
+    <string name="menu_search">Search</string>
+    <string name="search_hint">Search name or SKU</string>
+    <string name="menu_sort">Sort</string>
+    <string name="sort_default">Order added</string>
+    <string name="sort_empty_first">Empty items first</string>
+    <string name="sort_name">Name (A to Z)</string>
+    <string name="no_matches_title">No matches</string>
+    <string name="no_matches_body">Try a different name or SKU.</string>
+    <string name="edit_item_action">edit item</string>
+    <string name="sku_loc_fmt">SKU %1$s\n%2$s</string>
+
+    <!-- Low-stock alert -->
+    <string name="low_switch">Text me when an item runs low</string>
+    <string name="low_why">Sends one text when a count drops to the item\'s low-stock level.</string>
+    <string name="alert_low_msg">StockTap: %1$s is running low. Count now: %2$d.</string>
+</resources>

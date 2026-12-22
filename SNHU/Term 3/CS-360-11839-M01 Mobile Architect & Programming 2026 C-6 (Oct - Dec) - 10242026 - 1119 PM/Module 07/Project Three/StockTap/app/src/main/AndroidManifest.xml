@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- SEND_SMS is the only permission the app asks for. It sends the stock alerts.
+         required=false so the app still installs on tablets/emulators without a modem. -->
+    <uses-feature
+        android:name="android.hardware.telephony"
+        android:required="false" />
+    <uses-permission android:name="android.permission.SEND_SMS" />
+
+    <!-- Backup is off so logins and phone numbers are never copied to the cloud.
+         The first rules file covers Android 12 and newer, the second covers older versions. -->
+    <application
+        android:name=".StockTapApp"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StockTap">
+
+        <activity
+            android:name=".ui.LoginActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".ui.SignUpActivity"
+            android:exported="false"
+            android:label="@string/sign_up_title"
+            android:parentActivityName=".ui.LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.InventoryActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.ItemEditActivity"
+            android:exported="false"
+            android:parentActivityName=".ui.InventoryActivity"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".ui.AlertSettingsActivity"
+            android:exported="false"
+            android:label="@string/alert_settings_title"
+            android:parentActivityName=".ui.InventoryActivity" />
+    </application>
+</manifest>

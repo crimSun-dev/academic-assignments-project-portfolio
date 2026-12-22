@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DravenChenModuleSix</string>
+    <string name="title">Light Sensor Reader</string>
+    <string name="subtitle">Ambient light from SensorManager (Sensor.TYPE_LIGHT)</string>
+    <string name="waiting">Waiting for sensor…</string>
+    <string name="waiting_level">Change the light value in the emulator\'s Virtual sensors panel</string>
+    <string name="no_light_sensor">This device has no light sensor.</string>
+    <string name="not_available">N/A</string>
+    <string name="sensor_info">Sensor: %1$s\nVendor: %2$s\nMax range: %3$.0f lx</string>
+    <string name="lux_value">%1$.1f lx</string>
+    <string name="stats">Readings: %1$d   Min: %2$.1f lx   Max: %3$.1f lx</string>
+</resources>

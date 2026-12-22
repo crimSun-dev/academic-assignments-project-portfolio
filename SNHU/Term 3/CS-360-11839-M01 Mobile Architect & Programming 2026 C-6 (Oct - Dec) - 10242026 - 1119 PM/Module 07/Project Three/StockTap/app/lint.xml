@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- The Android Gradle Plugin is pinned to 9.4.1 on purpose: it matches the course's
+         Android Studio version. A newer plugin can refuse to open in an older Studio. -->
+    <issue id="AndroidGradlePluginVersion" severity="ignore" />
+</lint>

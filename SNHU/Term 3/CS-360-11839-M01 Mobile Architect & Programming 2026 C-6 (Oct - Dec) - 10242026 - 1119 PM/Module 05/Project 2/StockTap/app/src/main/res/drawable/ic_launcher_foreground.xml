@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stacked box, kept inside the 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,32 L76,43 L54,54 L32,43 Z" />
+    <path
+        android:fillColor="#D9E5FA"
+        android:pathData="M32,47 L52,57 L52,80 L32,70 Z" />
+    <path
+        android:fillColor="#A9C4F0"
+        android:pathData="M56,57 L76,47 L76,70 L56,80 Z" />
+</vector>

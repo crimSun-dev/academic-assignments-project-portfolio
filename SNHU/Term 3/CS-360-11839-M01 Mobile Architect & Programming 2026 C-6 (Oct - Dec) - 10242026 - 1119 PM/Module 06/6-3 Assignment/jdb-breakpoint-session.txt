@@ -1,0 +1,59 @@
+Set uncaught java.lang.Throwable
+Set deferred uncaught java.lang.Throwable
+Initializing jdb ...
+> Ignoring cmd -2147483640/199/1 from the VM
+Set breakpoint com.example.dravenchenmodulesix.MainActivity:119
+> Nothing suspended.
+> No thread specified.
+> No default thread specified: use the "thread" command first.
+> No current thread
+ this.readingCount = null
+> No current thread
+ this.minLux = null
+> No current thread
+ this.maxLux = null
+> > Nothing suspended.
+
+Breakpoint hit: "thread=main", com.example.dravenchenmodulesix.MainActivity.onSensorChanged(), line=119 bci=37
+
+main[1]   [1] com.example.dravenchenmodulesix.MainActivity.onSensorChanged (MainActivity.java:119)
+  [2] android.hardware.SystemSensorManager$SensorEventQueue.dispatchSensorEvent (SystemSensorManager.java:1,101)
+  [3] android.os.MessageQueue.nativePollOnce (native method)
+  [4] android.os.MessageQueue.nextDeliQueue (MessageQueue.java:791)
+  [5] android.os.MessageQueue.next (MessageQueue.java:771)
+  [6] android.os.Looper.loopOnce (Looper.java:232)
+  [7] android.os.Looper.loop (Looper.java:397)
+  [8] android.app.ActivityThread.main (ActivityThread.java:9,523)
+  [9] java.lang.reflect.Method.invoke (native method)
+  [10] com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run (RuntimeInit.java:575)
+  [11] com.android.internal.os.ZygoteInit.main (ZygoteInit.java:939)
+main[1] Method arguments:
+lux = 320.0
+Local variables:
+event = instance of android.hardware.SensorEvent(id=21797)
+main[1]  this.readingCount = 2
+main[1]  this.minLux = 0.0
+main[1]  this.maxLux = 320.0
+main[1] > 
+Breakpoint hit: "thread=main", com.example.dravenchenmodulesix.MainActivity.onSensorChanged(), line=119 bci=37
+
+main[1]   [1] com.example.dravenchenmodulesix.MainActivity.onSensorChanged (MainActivity.java:119)
+  [2] android.hardware.SystemSensorManager$SensorEventQueue.dispatchSensorEvent (SystemSensorManager.java:1,101)
+  [3] android.os.MessageQueue.nativePollOnce (native method)
+  [4] android.os.MessageQueue.nextDeliQueue (MessageQueue.java:791)
+  [5] android.os.MessageQueue.next (MessageQueue.java:771)
+  [6] android.os.Looper.loopOnce (Looper.java:232)
+  [7] android.os.Looper.loop (Looper.java:397)
+  [8] android.app.ActivityThread.main (ActivityThread.java:9,523)
+  [9] java.lang.reflect.Method.invoke (native method)
+  [10] com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run (RuntimeInit.java:575)
+  [11] com.android.internal.os.ZygoteInit.main (ZygoteInit.java:939)
+main[1] Method arguments:
+lux = 12000.0
+Local variables:
+event = instance of android.hardware.SensorEvent(id=21797)
+main[1]  this.readingCount = 3
+main[1]  this.minLux = 0.0
+main[1]  this.maxLux = 12000.0
+main[1] Removed: breakpoint com.example.dravenchenmodulesix.MainActivity:119
+main[1] > 

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.StockTap" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorOnPrimary">@color/on_brand</item>
+        <item name="colorPrimaryContainer">@color/brand_light</item>
+        <item name="colorOnPrimaryContainer">@color/brand_dark</item>
+        <item name="colorPrimaryInverse">@color/brand_light</item>
+        <!-- Cards, menus and dialogs. Without these, Material fills them with a pale purple. -->
+        <item name="elevationOverlayEnabled">false</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorSurfaceContainerLow">@color/card</item>
+        <item name="colorSurfaceContainer">@color/card</item>
+        <item name="colorSurfaceContainerHigh">@color/card</item>
+        <item name="colorError">@color/out</item>
+        <item name="android:colorBackground">@color/surface_bg</item>
+        <item name="android:statusBarColor">@color/brand_dark</item>
+    </style>
+
+    <!-- The toolbar uses white text. Its pop-up menu needs dark text on white instead. -->
+    <style name="ThemeOverlay.StockTap.Menu" parent="ThemeOverlay.Material3.Light">
+        <item name="colorPrimary">@color/brand</item>
+        <item name="colorControlActivated">@color/brand</item>
+        <item name="colorSurfaceContainer">@color/card</item>
+    </style>
+</resources>
